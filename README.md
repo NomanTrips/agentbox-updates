@@ -21,7 +21,17 @@ agentbox-<version>-linux-arm64.tar.gz.sha256
 
 The `.sha256` file contains the expected SHA-256 checksum for the corresponding archive.
 
-## Installing updates
+## Installing
+
+On a fresh 64-bit Raspberry Pi OS install:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/NomanTrips/agentbox-updates/main/install.sh | sudo -E bash
+```
+
+The installer downloads the latest Linux ARM64 release asset, verifies its checksum, installs the AgentBox application layer, starts the systemd service, and configures future updates from this repository.
+
+## Updating
 
 AgentBox devices can check the latest GitHub Release, download the matching Linux ARM64 archive, verify its checksum, and apply the update locally.
 
